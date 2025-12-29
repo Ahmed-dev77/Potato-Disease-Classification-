@@ -1,0 +1,7 @@
+model_config_list: {
+  config: {
+    name: 'potato_model',
+    base_path: '/potato-disease-classification/Saved_Models/1',
+    model_platform: 'tensorflow'
+  }
+}
